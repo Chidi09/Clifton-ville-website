@@ -8,7 +8,7 @@ const plans = [
   {
     title: 'Independent',
     subtitle: 'Retirement Living',
-    price: '₦1.2M',
+    price: '₦1.3M',
     accent: 'from-sky-500 to-blue-600',
     ring: 'ring-sky-200',
     points: [
@@ -21,7 +21,7 @@ const plans = [
   {
     title: 'Semi Independent',
     subtitle: 'Assisted Living',
-    price: '₦1.55M',
+    price: '₦1.6M',
     accent: 'from-[#003399] to-blue-800',
     ring: 'ring-blue-200',
     featured: true,
@@ -35,7 +35,7 @@ const plans = [
   {
     title: 'Dependent Clients',
     subtitle: 'Nursing Home Care',
-    price: '₦2.3M',
+    price: '₦2.5M',
     accent: 'from-amber-500 to-orange-600',
     ring: 'ring-orange-200',
     points: [
@@ -52,7 +52,7 @@ const Pricing = () => {
     "@type": "PriceSpecification",
     "@id": "https://cliftonvillegardens.com/pricing#pricing",
     "name": "Cliftonville Gardens Care Packages & Pricing",
-    "description": "Transparent supported living and care package pricing: Independent Retirement, Semi-Independent Assisted Living, and Dependent Nursing Care.",
+    "description": "Transparent, all-inclusive monthly care package pricing: Independent Retirement (₦1.3M), Semi-Independent Assisted Living (₦1.6M), and Fully Dependent Nursing Care (₦2.5M). Rates include accommodation, bills and care cost.",
     "priceCurrency": "NGN"
   };
 
@@ -60,7 +60,7 @@ const Pricing = () => {
     <div className="overflow-x-hidden bg-stone-50">
       <SEO
         title="Pricing & Care Packages | Transparent Rates"
-        description="Explore tailored care packages: Independent Retirement (₦1.2M), Semi-Independent Assisted Living (₦1.55M), and Dependent Nursing Care (₦2.3M)."
+        description="Explore all-inclusive monthly care packages: Independent Retirement (₦1.3M), Semi-Independent Assisted Living (₦1.6M), and Fully Dependent Nursing Care (₦2.5M). Accommodation, bills and care cost included."
         keywords={['supported living pricing Nigeria', 'assisted living cost Abeokuta', 'retirement home rates Ogun State', 'nursing care packages']}
         canonical="/pricing"
         badge="Tailored Care Packages"
@@ -94,7 +94,7 @@ const Pricing = () => {
             transition={{ delay: 0.2 }}
             className="text-blue-100 text-base md:text-lg max-w-3xl mx-auto mt-5 leading-relaxed"
           >
-            Our pricing is structured by care level so each resident receives the right support while maintaining comfort, dignity, and a high quality of life.
+            Our pricing is structured by care level so each resident receives the right support while maintaining comfort, dignity, and a high quality of life. Every rate is a single, all-inclusive monthly charge covering accommodation, bills, and care cost.
           </motion.p>
         </div>
       </section>
@@ -126,8 +126,12 @@ const Pricing = () => {
 
                 <div className="mt-5 flex items-end gap-2">
                   <p className="text-4xl md:text-5xl font-extrabold text-slate-900">{plan.price}</p>
-                  <span className="text-slate-500 font-semibold pb-1">Quarterly</span>
+                  <span className="text-slate-500 font-semibold pb-1">Monthly</span>
                 </div>
+
+                <p className="mt-3 inline-flex items-center rounded-full bg-emerald-50 text-emerald-700 px-3 py-1 text-xs font-semibold">
+                  All-inclusive: accommodation, bills &amp; care
+                </p>
 
                 <div className="h-px bg-gradient-to-r from-slate-200 via-slate-300 to-slate-200 my-6" />
 
@@ -151,6 +155,12 @@ const Pricing = () => {
           >
             <p className="font-semibold text-white">Pricing note</p>
             <p className="mt-2 text-sm md:text-base leading-relaxed">
+              All rates are charged monthly and are fully inclusive of accommodation, bills, and care cost. Every package includes 24-hour power supply, water, and staff presence in the community.
+            </p>
+            <p className="mt-3 text-sm md:text-base leading-relaxed">
+              Residents who need one-to-one, round-the-clock care are supported through a tailored arrangement — please speak with our team to discuss and agree a plan.
+            </p>
+            <p className="mt-3 text-sm md:text-base leading-relaxed">
               Package placement is based on assessed care requirements at the point of onboarding to ensure each resident receives the right level of support.
             </p>
           </motion.div>
