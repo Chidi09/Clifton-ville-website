@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Phone, Mail, MapPin, ChevronRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import logoImage from '../assets/logo.jpg';
+import logoMark from '../assets/logo-mark.png';
 import navLogo from '../assets/logo-trimmed.png';
 
 // Social media icons
@@ -183,9 +183,21 @@ const Layout = ({ children }) => {
       <footer className="bg-[#003399] text-white py-20 border-t border-blue-800">
         <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-12">
           <div className="md:col-span-2">
-            <div className="flex items-center gap-3 mb-6">
-               <img src={logoImage} alt="Cliftonville Gardens" className="h-20 w-20 rounded-xl object-cover drop-shadow-[0_0_4px_rgba(255,255,255,0.5)]" />
-               <span className="font-bold text-2xl tracking-tight text-white">Cliftonville Gardens</span>
+            <div className="flex items-center gap-4 mb-6">
+              <div className="shrink-0 grid place-items-center w-16 h-16 md:w-20 md:h-20 rounded-2xl bg-white p-2.5 shadow-lg shadow-blue-950/40 ring-1 ring-white/25">
+                <img
+                  src={logoMark}
+                  alt=""
+                  aria-hidden="true"
+                  className="w-full h-full object-contain"
+                />
+              </div>
+              <div>
+                <p className="font-bold text-xl md:text-2xl tracking-tight text-white leading-tight">Cliftonville Gardens</p>
+                <p className="text-[10px] md:text-[11px] uppercase tracking-[0.18em] text-sky-300 font-semibold mt-1.5">
+                  A safe and nurturing community
+                </p>
+              </div>
             </div>
             <p className="leading-relaxed mb-8 max-w-sm">
               A safe, nurturing environment where residents can thrive and lead fulfilling lives. Located in the heart of Ogun State.
